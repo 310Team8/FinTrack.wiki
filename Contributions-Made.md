@@ -1,0 +1,10 @@
+# Contributions
+
+| Name           | Contribution Details                                 |
+| -------------- | ---------------------------------------------------- |
+| Andrew Shin    | - Created new documentation issue #1, #4.<br>- Created new bug report issue #3.<br>- Fixed bug report issue #3 with #5. <br>- Finished Project Documentations Section #1 with #2 and #4 with #6.|
+| Sarah Rabah    |  |
+| Shubh Bhargava | - Approved issues #1, #3, #4.<br>- Reviewed Pull requests #2, #5, #6 |
+| Sahan De Silva | - Approved issues #1, #3, #4. |
+| Joshua Manners | |
+ 
