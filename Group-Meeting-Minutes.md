@@ -24,3 +24,12 @@
 - **Minutes**:
   - 7:30pm - 8:45pm
 
+## Remote meeting on Discord Monday 10/08/2024
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
+- **Agenda**:
+  - Keep track of progress
+  - Keep creating issues on github. 
+  - Working on features/documentation
+- **Minutes**:
+  - 6:45pm - 7:23pm
+
