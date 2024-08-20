@@ -43,7 +43,7 @@
   - 7:25pm - 7:40pm
 
 
-## Remote meeting on Discord Tuesday 20/08/2024
+## In Person meeting on Campus Tuesday 20/08/2024
 - **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava
 - **Agenda**:
   - Keep track of progress
