@@ -17,7 +17,7 @@
 
 
 ## Remote meeting on Discord Monday 05/08/2024
-- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
 - **Agenda**:
   - Plan and come up with all the issues required for the project.
   - Create the issues on github.
@@ -25,7 +25,7 @@
   - 7:30pm - 8:45pm
 
 ## Remote meeting on Discord Monday 10/08/2024
-- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
 - **Agenda**:
   - Keep track of progress
   - Keep creating issues on github. 
@@ -34,7 +34,7 @@
   - 6:45pm - 7:23pm
 
 ## Remote meeting on Discord Thursday 15/08/2024
-- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
 - **Agenda**:
   - Keep track of progress
   - Keep creating issues on github. 
@@ -44,11 +44,18 @@
 
 
 ## In Person meeting on Campus Tuesday 20/08/2024
-- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
 - **Agenda**:
   - Keep track of progress
   - Keep creating issues on github. 
   - Last minute meeting to go over specification and try finish everything by EOD
 - **Minutes**:
   - 12:25pm - 1:15pm
+
+## Remote meeting on Discord Thursday 22/08/2024
+- **Attendees**: Andrew Shin, Sarah Rabah, Sahan De Silva, Shubh Bhargava, Joshua Manners
+- **Agenda**:
+  - Final Touches and thoughts before making release and handing in project
+- **Minutes**:
+  - 11:14pm - 12:21pm
 
