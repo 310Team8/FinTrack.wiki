@@ -59,3 +59,44 @@
 - **Minutes**:
   - 11:14pm - 12:21pm
 
+## Remote meeting on Discord Friday 13/09/2024
+- **Attendees**: Ming Huang, Chris Kwon, Troy Mackenzie-Smee, Venxia Niu, Aaron Worsnop, Huaiwen Zhang
+- **Agenda**:
+  - Understand new assignment
+  - Discuss how to distribute project proposal tasks
+- **Actions**:
+  - Update Draft templates: bug reports, feature request, pull request template
+- **Minutes**:
+  - 4:00pm - 4:30pm
+
+## Remote meeting on Discord Friday 20/09/2024
+- **Attendees**: Ming Huang, Chris Kwon, Troy Mackenzie-Smee, Venxia Niu, Aaron Worsnop, Huaiwen Zhang
+- **Agenda**:
+  - Review progress and work on assigned tasks
+- **Actions**:
+  - Changed new features being worked on
+- **Minutes**:
+  - 4:00pm - 4:15pm
+
+## Remote meeting on Discord Friday 27/09/2024
+- **Attendees**: Ming Huang, Chris Kwon, Troy Mackenzie-Smee, Venxia Niu, Aaron Worsnop, Huaiwen Zhang
+- **Agenda**:
+  - Keep track of progress
+  - Discuss when everything should be finished by
+- **Minutes**:
+  - 4:00pm - 4:10pm
+
+## Remote meeting on Discord Friday 04/10/2024
+- **Attendees**: Ming Huang, Chris Kwon, Troy Mackenzie-Smee, Venxia Niu, Aaron Worsnop, Huaiwen Zhang
+- **Agenda**:
+  - Catch up of where everyone is at
+  - Go over specification
+- **Actions**:
+  - Troy and Aaron to write refactoring paragraph and add to wiki
+  - Aaron will submit release
+- **Minutes**:
+  - 4:00pm - 4:15pm
+
+
+
+
