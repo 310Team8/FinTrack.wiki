@@ -1,4 +1,4 @@
-# Contributions
+# First Half Contributions 
 
 | Name           | Contribution Details                                 |
 | -------------- | ---------------------------------------------------- |
@@ -7,4 +7,15 @@
 | Shubh Bhargava | - Created the Asset View (PR #57) <br>- Created the pull request regarding the removal of navigation bar buttons (PR #58) <br>- Created Issues #16, #17, #54, #58 <br>- Approved issues #1, #3, #4, #7, #13, #15, #18, #27, #47, #63<br>- Reviewed Pull requests #2, #5, #6, #20, #32, #48, #68 |
 | Sahan De Silva | - Approved issues #1, #3, #4, #7, #11, #13, #16, #18, #23, #24 #29, #33, #34, #35, #36, #43, #61, #64.<br>- Reviewed Pull requests #14, #22, #25, #26, #30, #37, #45, #46, #59, #60 .<br>- Created new Bug fix report issue (Co-created) #15, #63.<br>- Created new Feature Request (Co-created) #17, #61; #27, #47, #51.<br>- Implemented Bug fix #15 with #19, #63 with #65, #61 with #68.<br>- Implemented Feature request for Income View #27 with #28.<br>- Implemented Feature Request for Goals view #47 with #48.<br>- Implemented Feature request Registration view #51 with #52.<br>- Implemented Feature Request API implementation #17 with #50.<br>- Finished Javadoc comments for Assets Class with #65.|
 | Joshua Manners | - Reviewed Pull request #8 <br>- Added header buttons for website navigation and two of the views with #41<br>- Added tests for all service classes with #66<br>- Updated tests to account for changes to the views #66|
- 
+
+# Second Half Contributions 
+
+| Name           | Contribution Details                                 |
+| -------------- | ---------------------------------------------------- |
+| Aaron Worsnop | - Created new issues #71, #73, #75, #76.<br> - Updated GitHub PR, Issue and Feature Templates with PR #72. <br> - General refactoring of the codebase with PR #77 <br> - Wiki content: Refactoring <br> - Added GitHub Issue and PR labels <br> - Reviewed Pull request #94, #88 |
+| Chris Kwon | - Created new issues #74, #93.<br> - Updated README with PR #94. <br> - Implemented invoice management with PR #85 <br> - Reviewed Pull request #90, #87, #86 |
+| Huaiwen Zhang | - Created new issues #84.<br> - Implemented Business Profile with PR #87 <br> - Reviewed Pull request #92 |
+| Ming Huang | - Created new issues #84.<br> - Implemented Financial Generator with PR #86 <br> - Meeting minutes <br> - Reviewed Pull request #83, #81 |
+| Troy Mackenzie-Smee |- Refactoring Gitignore and environment variables with PR #81 <br> - Cleanup TODO methods with PR #88 <br> - Wiki content: Refactoring <br> - Reviewed Pull request #77, #80 |
+| Venxia Niu | - Created new issues #79, #82, #89, #91.<br>  - Implemented CashFlow Forecasting with PR #80, #82 <br>  - Added custom label descriptions to Contributor Guidelines with PR #90 <br>  - Updated Description.md with PR #92  <br> - Wiki Content <br> - Reviewed Pull request #85, #94 |
+
